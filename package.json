@@ -1,0 +1,13 @@
+{
+  "name": "currency-api",
+  "version": "1.0.0",
+  "description": "Currency conversion API that fetches rates from CDN, stores in CSV, and serves conversions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
